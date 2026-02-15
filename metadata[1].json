@@ -1,0 +1,14 @@
+{
+  "name": "Tayyaba Ishaq Portfolio",
+  "description": "A professional portfolio webpage for Tayyaba Ishaq, a graphic designer and social media marketer, featuring a violet color theme and subtle fade-in animations for a modern look.",
+  "entry": "index.html",
+  "multiPage": false,
+  "files": [
+    "index.html",
+    "metadata.json"
+  ],
+  "tailwind": {
+    "source": "play-cdn"
+  },
+  "generatedAt": "2024-07-30T12:30:00Z"
+}
